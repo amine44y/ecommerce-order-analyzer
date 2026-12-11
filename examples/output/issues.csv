@@ -1,0 +1,6 @@
+source_row,order_id,field,issue,value
+38,ORD-1001,order_id,duplicate_order_id,ORD-1001
+39,ORD-1099,order_date,missing_or_invalid,bad-date
+39,ORD-1099,city,missing_or_invalid,
+39,ORD-1099,unit_price,missing_or_invalid,
+39,ORD-1099,status,unknown_status,unknown

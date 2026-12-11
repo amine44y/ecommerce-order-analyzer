@@ -1,0 +1,191 @@
+{
+  "total_orders": 38,
+  "status_counts": {
+    "cancelled": 6,
+    "confirmed": 2,
+    "delivered": 24,
+    "pending": 1,
+    "returned": 4,
+    "unknown": 1
+  },
+  "delivered": 24,
+  "cancelled": 6,
+  "returned": 4,
+  "pending": 1,
+  "confirmed_orders": 30,
+  "confirmation_rate_percent": 78.95,
+  "delivery_rate_of_confirmed_percent": 80.0,
+  "delivery_success_of_dispatched_percent": 85.71,
+  "cancellation_rate_percent": 15.79,
+  "return_rate_percent": 10.53,
+  "product_revenue_delivered": 55600.0,
+  "collected_revenue_delivered": 68900.0,
+  "average_order_value_delivered": 2316.67,
+  "lost_order_value_cancelled_returned": 31150.0,
+  "top_products": [
+    {
+      "product": "Knife Holder",
+      "orders": 9,
+      "delivered": 6
+    },
+    {
+      "product": "Storage Box 12L",
+      "orders": 8,
+      "delivered": 5
+    },
+    {
+      "product": "Microfiber Cloths Pack",
+      "orders": 7,
+      "delivered": 5
+    },
+    {
+      "product": "Spice Rack",
+      "orders": 7,
+      "delivered": 4
+    },
+    {
+      "product": "Kitchen Organizer",
+      "orders": 7,
+      "delivered": 4
+    }
+  ],
+  "top_cities": [
+    {
+      "city": "Oran",
+      "orders": 6
+    },
+    {
+      "city": "Constantine",
+      "orders": 5
+    },
+    {
+      "city": "Blida",
+      "orders": 5
+    },
+    {
+      "city": "Setif",
+      "orders": 5
+    },
+    {
+      "city": "Annaba",
+      "orders": 4
+    },
+    {
+      "city": "Tlemcen",
+      "orders": 4
+    },
+    {
+      "city": "Bejaia",
+      "orders": 4
+    },
+    {
+      "city": "Alger",
+      "orders": 4
+    }
+  ],
+  "refusal_reasons": [
+    {
+      "reason": "Price too high",
+      "orders": 3
+    },
+    {
+      "reason": "Wrong size/fit",
+      "orders": 2
+    },
+    {
+      "reason": "Address issue",
+      "orders": 2
+    },
+    {
+      "reason": "No answer",
+      "orders": 2
+    },
+    {
+      "reason": "Changed mind",
+      "orders": 1
+    }
+  ],
+  "daily_trend": [
+    {
+      "date": "2026-12-01",
+      "orders": 3,
+      "delivered": 2,
+      "cancelled": 0,
+      "returned": 1,
+      "revenue": 6700.0
+    },
+    {
+      "date": "2026-12-02",
+      "orders": 5,
+      "delivered": 4,
+      "cancelled": 0,
+      "returned": 1,
+      "revenue": 11700.0
+    },
+    {
+      "date": "2026-12-03",
+      "orders": 4,
+      "delivered": 3,
+      "cancelled": 0,
+      "returned": 1,
+      "revenue": 4600.0
+    },
+    {
+      "date": "2026-12-04",
+      "orders": 4,
+      "delivered": 3,
+      "cancelled": 0,
+      "returned": 1,
+      "revenue": 7700.0
+    },
+    {
+      "date": "2026-12-05",
+      "orders": 4,
+      "delivered": 2,
+      "cancelled": 1,
+      "returned": 0,
+      "revenue": 5600.0
+    },
+    {
+      "date": "2026-12-06",
+      "orders": 4,
+      "delivered": 2,
+      "cancelled": 1,
+      "returned": 0,
+      "revenue": 9750.0
+    },
+    {
+      "date": "2026-12-07",
+      "orders": 4,
+      "delivered": 2,
+      "cancelled": 1,
+      "returned": 0,
+      "revenue": 6700.0
+    },
+    {
+      "date": "2026-12-08",
+      "orders": 3,
+      "delivered": 2,
+      "cancelled": 1,
+      "returned": 0,
+      "revenue": 2700.0
+    },
+    {
+      "date": "2026-12-09",
+      "orders": 3,
+      "delivered": 2,
+      "cancelled": 1,
+      "returned": 0,
+      "revenue": 5350.0
+    },
+    {
+      "date": "2026-12-10",
+      "orders": 3,
+      "delivered": 2,
+      "cancelled": 1,
+      "returned": 0,
+      "revenue": 8100.0
+    }
+  ],
+  "issues_found": 5
+}

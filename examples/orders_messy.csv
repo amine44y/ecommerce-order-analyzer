@@ -1,0 +1,39 @@
+Order ID,Date,Customer,Phone,City,Product,Quantity,Unit Price,Delivery Fee,Status,Refusal Reason,Payment Method,Source
+ORD-1001,2026-12-02,Customer 01,0550000001,Oran,Knife Holder,1,1900,500,delivered,,Cash on delivery,Instagram
+ORD-1002,2026-12-03,Customer 02,0550000002,Constantine,Microfiber Cloths Pack,1,750,600,delivered,,Cash on delivery,TikTok
+ORD-1003,04/12/2026,Customer 03,0550000003,Blida,Storage Box 12L,2,1450,700,delivered,,Cash on delivery,Website
+ORD-1004,2026-12-05,Customer 04,0550000004,Setif,Spice Rack,1,"2,300",400,delivered,,Cash on delivery,Facebook
+ORD-1005,2026-12-06,Customer 05,0550000005,Annaba,Kitchen Organizer,1,2850,500,delivered,,Cash on delivery,Instagram
+ORD-1006,07/12/2026,Customer 06,0550000006,Tlemcen,Knife Holder,2,1900,600,delivered,,Cash on delivery,TikTok
+ORD-1007,2026-12-08,Customer 07,0550000007,Bejaia,Microfiber Cloths Pack,1,750,700,delivered,,Cash on delivery,Website
+ORD-1008,2026-12-09,Customer 08,0550000008,Alger,Storage Box 12L,1,"1,450",400,delivered,,Cash on delivery,Facebook
+ORD-1009,10/12/2026,Customer 09,0550000009,Oran,Spice Rack,2,2300,500,delivered,,Cash on delivery,Instagram
+ORD-1010,2026-12-01,Customer 10,0550000010,Constantine,Kitchen Organizer,1,2850,600,delivered,,Cash on delivery,TikTok
+ORD-1011,2026-12-02,Customer 11,0550000011,Blida,Knife Holder,1,1900,700,delivered,,Cash on delivery,Website
+ORD-1012,03/12/2026,Customer 12,0550000012,Setif,Microfiber Cloths Pack,2,750,400,delivered,,Cash on delivery,Facebook
+ORD-1013,2026-12-04,Customer 13,0550000013,Annaba,Storage Box 12L,1,1450,500,delivered,,Cash on delivery,Instagram
+ORD-1014,2026-12-05,Customer 14,0550000014,Tlemcen,Spice Rack,1,2300,600,delivered,,Cash on delivery,TikTok
+ORD-1015,06/12/2026,Customer 15,0550000015,Bejaia,Kitchen Organizer,2,2850,700,delivered,,Cash on delivery,Website
+ORD-1016,2026-12-07,Customer 16,0550000016,Alger,Knife Holder,1,"1,900",400,delivered,,Cash on delivery,Facebook
+ORD-1017,2026-12-08,Customer 17,0550000017,Oran,Microfiber Cloths Pack,1,750,500,delivered,,Cash on delivery,Instagram
+ORD-1018,09/12/2026,Customer 18,0550000018,Constantine,Storage Box 12L,2,1450,600,delivered,,Cash on delivery,TikTok
+ORD-1019,2026-12-10,Customer 19,0550000019,Blida,Spice Rack,1,2300,700,livré,,Cash on delivery,Website
+ORD-1020,2026-12-01,Customer 20,0550000020,Setif,Kitchen Organizer,1,"2,850",400,livré,,Cash on delivery,Facebook
+ORD-1021,02/12/2026,Customer 21,0550000021,Annaba,Knife Holder,2,1900,500,livré,,Cash on delivery,Instagram
+ORD-1022,2026-12-03,Customer 22,0550000022,Tlemcen,Microfiber Cloths Pack,1,750,600,تم التسليم,,Cash on delivery,TikTok
+ORD-1023,2026-12-04,Customer 23,0550000023,Bejaia,Storage Box 12L,1,1450,700,تم التسليم,,Cash on delivery,Website
+ORD-1024,05/12/2026,Customer 24,0550000024,Alger,Spice Rack,2,"2,300",400,cancelled,Wrong size,Cash on delivery,Facebook
+ORD-1025,2026-12-06,Customer 25,0550000025,Oran,Kitchen Organizer,1,2850,500,cancelled,Address issue,Cash on delivery,Instagram
+ORD-1026,2026-12-07,Customer 26,0550000026,Constantine,Knife Holder,1,1900,600,cancelled,Address issue,Cash on delivery,TikTok
+ORD-1027,08/12/2026,Customer 27,0550000027,Blida,Microfiber Cloths Pack,2,750,700,cancelled,لا يرد,Cash on delivery,Website
+ORD-1028,2026-12-09,Customer 28,0550000028,Setif,Storage Box 12L,1,"1,450",400,annulé,Price too high,Cash on delivery,Facebook
+ORD-1029,2026-12-10,Customer 29,0550000029,Annaba,Spice Rack,1,2300,500,annulé,Wrong size,Cash on delivery,Instagram
+ORD-1030,01/12/2026,Customer 30,0550000030,Tlemcen,Kitchen Organizer,2,2850,600,returned,trop cher,Cash on delivery,TikTok
+ORD-1031,2026-12-02,Customer 31,0550000031,Bejaia,Knife Holder,1,1900,700,returned,Changed mind,Cash on delivery,Website
+ORD-1032,2026-12-03,Customer 32,0550000032,Alger,Microfiber Cloths Pack,1,750,400,returned,No answer,Cash on delivery,Facebook
+ORD-1033,04/12/2026,Customer 33,0550000033,Oran,Storage Box 12L,2,1450,500,refusé,trop cher,Cash on delivery,Instagram
+ORD-1034,2026-12-05,Customer 34,0550000034,Constantine,Spice Rack,1,2300,600,confirmed,,Cash on delivery,TikTok
+ORD-1035,2026-12-06,Customer 35,0550000035,Blida,Kitchen Organizer,1,2850,700,confirmed,,Cash on delivery,Website
+ORD-1036,07/12/2026,Customer 36,0550000036,Setif,Knife Holder,2,"1,900",400,pending,,Cash on delivery,Facebook
+ORD-1001,2026-12-02,Customer 01,0550000001,Oran,Knife Holder,1,1900,500,delivered,,Cash on delivery,Instagram
+ORD-1099,bad-date,Customer 37,,,Storage Box 12L,,,500,unknown,,Cash on delivery,Facebook

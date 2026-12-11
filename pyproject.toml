@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-order-analyzer"
+version = "0.1.0"
+description = "Clean and analyze e-commerce and cash-on-delivery orders from CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amine" }]
+keywords = ["ecommerce", "orders", "csv", "data-cleaning", "analytics", "cash-on-delivery"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business :: Financial :: Spreadsheet",
+]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+dev = ["openpyxl>=3.1"]
+
+[project.scripts]
+ecommerce-order-analyzer = "order_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["order_analyzer*"]
